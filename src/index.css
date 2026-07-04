@@ -1,13 +1,44 @@
 @import "tailwindcss";
 
 @theme {
-  --color-bloom-bg: #eefcf4;
-  --color-bloom-dark: #0f4c3a;
-  --color-bloom-primary: #139b68;
-  --color-bloom-card: #25d366;
+  /* Vibrant Cyber-Physical Theme */
+  --color-veda-bg: #090B10;       /* Deep Void (Richer dark) */
+  --color-veda-card: #131722;     /* Bluish-Dark for better contrast */
+  --color-veda-cyan: #00F0FF;     /* Pure Neon Cyan */
+  --color-veda-amber: #FF5E00;    /* Vibrant Tech Saffron/Orange */
+  --color-veda-text: #B4C5D6;     /* Brighter bluish-grey (padhne me asaan) */
+  --color-veda-heading: #FFFFFF;  /* Pure White for headings */
 }
 
 body {
-  background-color: var(--color-bloom-bg);
-  color: var(--color-bloom-dark);
+  background-color: var(--color-veda-bg);
+  color: var(--color-veda-text);
+  font-family: 'Inter', system-ui, sans-serif;
+  overflow-x: hidden;
+}
+/* Purana ::-webkit-scrollbar wala code hata do aur ye daalo */
+
+::-webkit-scrollbar { 
+  width: 6px; 
+}
+
+::-webkit-scrollbar-track { 
+  background: var(--color-veda-bg); 
+}
+
+::-webkit-scrollbar-thumb { 
+  background: #1A1D24; /* Ekdum subtle dark grey color */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover { 
+  background: var(--color-veda-amber); /* Jab mouse le jaoge toh industrial orange hoga */
+}
+
+/* Brighter Cyber Grid */
+.bg-cyber-grid {
+  background-image: 
+    linear-gradient(to right, rgba(0, 240, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 240, 255, 0.08) 1px, transparent 1px);
+  background-size: 40px 40px;
 }
